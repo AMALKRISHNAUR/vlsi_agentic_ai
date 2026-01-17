@@ -1,0 +1,19 @@
+import yaml
+import os
+
+def load_config(file_path):
+    """
+    Load YAML configuration from file.
+    
+    :param file_path: Path to YAML file.
+    :return: Dict of config values.
+    :raises FileNotFoundError: If file doesn't exist.
+    :raises ValueError: If YAML is invalid.
+    """
+    if not os.path.exists(file_path):
+        raise FileNotFoundError(f"Config file not found: {file_path}")
+    try:
+        with open(file_path, 'r') as f:
+            return yaml.safe_load(f)
+    except yaml.YAMLError as e:
+        raise ValueError(f"Invalid YAML in {file_path}: {e}")

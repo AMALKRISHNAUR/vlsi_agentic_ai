@@ -1,0 +1,8 @@
+(undo-tree-save-format-version . 1)
+"200ebc875b35cc911abe0a856cf1a58cbb28f091"
+[nil nil nil nil (26746 6633 260234 662000) 0 nil]
+([nil nil ((nil rear-nonsticky nil 1022 . 1023) (nil fontified nil 1 . 1023) (1 . 1023) (t . -1)) nil (26746 6633 260233 639000) 0 nil])
+([nil nil ((1023 . 1024)) nil (26746 6633 260229 241000) 0 nil])
+([nil nil ((1023 . 1024) (t 26746 6633 268854 597000)) nil (26746 6645 977708 359000) 0 nil])
+([nil current ((#("y" 0 1 (fontified t)) . -1023) (undo-tree-id0 . -1) (undo-tree-id1 . -1) (undo-tree-id2 . -1) (undo-tree-id3 . -1) (undo-tree-id4 . -1) (undo-tree-id5 . -1) (undo-tree-id6 . -1) (undo-tree-id7 . -1) (undo-tree-id8 . -1) (undo-tree-id9 . -1) (undo-tree-id10 . -1) (undo-tree-id11 . -1) (undo-tree-id12 . -1) (undo-tree-id13 . -1) (undo-tree-id14 . -1) (undo-tree-id15 . -1) (undo-tree-id16 . -1) (undo-tree-id17 . -1) (undo-tree-id18 . -1) (undo-tree-id19 . -1) (undo-tree-id20 . -1) (undo-tree-id21 . -1) (undo-tree-id22 . -1) (undo-tree-id23 . -1) 1024) nil (26746 6645 977704 683000) 0 nil])
+nil
